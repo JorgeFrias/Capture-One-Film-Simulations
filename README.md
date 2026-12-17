@@ -6,6 +6,7 @@ A modernized, organized, **Engine `1300` Adjustment Layer** edition of the 586 L
 
 - **`_Base Curves/`** — 5 camera-agnostic 1-click base tone curves (`Film Standard`, `Film Extra Shadow`, `Film High Contrast`, `Linear Response`, `Auto`).
 - **`_Film Grain/`** — 7 modular film grain presets tuned for modern high-resolution sensors (including `00 Grain Off`).
+- **`_Utilities/`** — Stackable helper Adjustment Layers (starting with `01 Skin Tone (Warm & Even)` to counter cool/magenta skin casts in open shade).
 - **`Agfa/`, `Fuji/`, `Ilford/`, `Kodak/`, `Polaroid/`, `PX/`** — All **586** film styles organized into **73** individual film stock folders with clean numbered short labels (`01 Base`, `02 - -`, `03 -`, `04 +`, …) so Capture One's Styles menu stays compact and properly sorted.
 
 ---
@@ -69,6 +70,9 @@ Open **`_Film Grain`** and pick a grain profile suited to your stock:
 | `06 Pushed High ISO (1600-3200)` | Harsh | Neopan 1600, Superia 1600, Delta 3200 |
 
 Because the 586 film styles no longer carry `FilmGrain*` tags, you can pick a grain preset once and freely switch film styles without losing your grain.
+
+### Optional: Fix Cool / Magenta Skin in Open Shade (`_Utilities`)
+If a portrait shot in open shade (or paired with a punchy stock like `Portra 400 UC` or `Ektar 100`) leans slightly purplish-pink on skin, stack **`_Utilities ▸ 01 Skin Tone (Warm & Even)`**. It adds a dedicated `Skin Tone (Warm & Even)` Adjustment Layer that gently warms and evens out skin hues (`Hue +3.45`, `Uniformity Hue 50.5`) without affecting White Balance, skies, or foliage.
 
 ---
 
