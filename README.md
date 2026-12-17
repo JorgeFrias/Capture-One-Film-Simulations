@@ -61,6 +61,13 @@ Then in Capture One:
 
 ## How to Use It (5-Step Modular Workflow)
 
+> **Prerequisite — Enable `Stack Styles`:**
+> 1. Open the **Styles and Presets** tool (`STYLE` tab).
+> 2. Click the **`...`** (Action) menu in the top-right corner of the tool.
+> 3. Check **`Stack Styles`** so a checkmark appears next to it.
+>
+> With `Stack Styles` enabled, you can combine **`_Base Curves`** + any **Layered Film Style** + **`_Utilities`** + **`_Film Grain`** without one overwriting the others. Click any active style again to remove its checkmark, or see the [Capture One Stack Styles documentation](https://support.captureone.com/hc/en-us/search?query=Stack+Styles) for more details.
+
 ### 1. Balance Your Photo on Background First
 On the **Background (`Image Layer`)**, set your **Exposure**, **White Balance**, and **Highlight / Shadow Recovery**. Because the layered styles never touch Exposure, White Balance, Sharpening, or HDR, your base adjustments stay completely untouched.
 
