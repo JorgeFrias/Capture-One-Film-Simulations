@@ -1,8 +1,8 @@
 # Capture One Film Simulations Layered
 
-A modernized, organized, **Engine `1300` Adjustment Layer** edition of the **586** LoloChristen / VSCO film styles for **Capture One 16+**, plus modular **`_Base Curves`**, **`_Film Grain`**, and **`_Utilities`** helpers.
+A modernized, organized, Engine `1300` Adjustment Layer edition of the 586 LoloChristen / VSCO film styles for **Capture One 16+**, plus modular `_Base Curves`, `_Film Grain`, and `_Utilities` helpers.
 
-Built and validated on **40MP Fujifilm X-Trans V (X-E5)** and **20MP Micro Four Thirds (Olympus E-M5 Mark III)** RAW files, and designed to work cleanly across any camera supported by Capture One.
+Built and validated on 40MP Fujifilm X-Trans V (X-E5) and 20MP Micro Four Thirds (Olympus E-M5 Mark III) RAW files, and designed to work cleanly across any camera supported by Capture One.
 
 ---
 
@@ -16,7 +16,7 @@ Finding reliable, consistent, free film style packs for modern Capture One is su
 - **Aggressive 2013 RGB S-curves:** Heavy Lightroom-era S-curves (pulling quarter-tone shadows from `25% → 13%`) stack on top of Capture One's `Film Standard` curve and crush shadows in sunlit scenes.
 - **No non-destructive layer workflow:** Styles dumped directly onto Background with no Opacity control and coarse `Granularity="50"` grain baked in.
 
-This repository fixes every one of those issues while preserving the authentic color science of all 586 film stocks.
+This repository fixes those issues while keeping each style's original color split.
 
 ---
 
@@ -54,8 +54,7 @@ Clone (or download and unzip) this repository directly into your Capture One Cus
 
 Then in Capture One:
 1. **Restart Capture One** so it indexes the new folder cleanly.
-2. In the **Styles and Presets** tool, click the **`...`** menu in the top-right corner and enable **`Stack Styles`**.
-   - *Why:* Stacking lets you combine **`_Base Curves`** + any **Layered Film Style** + **`_Utilities`** + **`_Film Grain`** without one erasing the others.
+2. Enable **Stack Styles** (steps under [How to Use It](#how-to-use-it-5-step-modular-workflow)).
 
 ---
 
@@ -63,35 +62,35 @@ Then in Capture One:
 
 > **Prerequisite — Enable `Stack Styles`:**
 > 1. Open the **Styles and Presets** tool (`STYLE` tab).
-> 2. Click the **`...`** (Action) menu in the top-right corner of the tool.
-> 3. Check **`Stack Styles`** so a checkmark appears next to it.
+> 2. Click the `...` (Action) menu in the top-right corner of the tool.
+> 3. Check `Stack Styles` so a checkmark appears next to it.
 >
-> With `Stack Styles` enabled, you can combine **`_Base Curves`** + any **Layered Film Style** + **`_Utilities`** + **`_Film Grain`** without one overwriting the others. Click any active style again to remove its checkmark, or see the [Capture One Stack Styles documentation](https://support.captureone.com/hc/en-us/search?query=Stack+Styles) for more details.
+> With `Stack Styles` enabled, you can combine `_Base Curves` + any **Layered Film Style** + `_Utilities` + `_Film Grain` without one overwriting the others. Click any active style again to remove its checkmark, or see the [Capture One Stack Styles documentation](https://support.captureone.com/hc/en-us/search?query=Stack+Styles) for more details.
 
 ### 1. Balance Your Photo on Background First
-On the **Background (`Image Layer`)**, set your **Exposure**, **White Balance**, and **Highlight / Shadow Recovery**. Because the layered styles never touch Exposure, White Balance, Sharpening, or HDR, your base adjustments stay completely untouched.
+On the **Background (`Image Layer`)**, set your **Exposure**, **White Balance**, and **Highlight / Shadow Recovery**. The layered styles never touch Exposure, White Balance, Sharpening, or HDR, so your Background edits stay as you set them.
 
 ### 2. Pick a Base Curve (`_Base Curves`)
-- **`01 Film Standard`** — Default neutral starting point (especially useful on Fujifilm cameras so third-party styles don't double-grade on top of an in-camera Film Simulation).
-- **`02 Film Extra Shadow`** — Best for harsh midday sunlight, backlit scenes, or high-contrast street photos.
-- **`03 Film High Contrast`** — Snappier baseline contrast.
-- **`04 Linear Response`** — Flat maximum-dynamic-range canvas (pair with `+0.5` to `+0.8` Exposure on Background).
-- **`05 Auto (In-Camera Sim)`** — 1-click return to your camera's default / in-camera Fujifilm Film Simulation.
+- `01 Film Standard` — Default neutral starting point (especially useful on Fujifilm cameras so third-party styles don't double-grade on top of an in-camera Film Simulation).
+- `02 Film Extra Shadow` — Best for harsh midday sunlight, backlit scenes, or high-contrast street photos.
+- `03 Film High Contrast` — Snappier baseline contrast.
+- `04 Linear Response` — Flat maximum-dynamic-range canvas (pair with `+0.5` to `+0.8` Exposure on Background).
+- `05 Auto (In-Camera Sim)` — 1-click return to your camera's default / in-camera Fujifilm Film Simulation.
 
 > **Multi-camera safe:** `_Base Curves` presets only set `FilmCurve` and omit `ICCProfile`, so Capture One maps the curve automatically to any camera (Fujifilm, Olympus/OM System, Sony, Canon, Nikon, Leica, etc.) while keeping that camera's native ICC profile (`ProStandard` or `Generic`).
 
 ### 3. Audition by Hovering, Then Click One Film Style
 Expand any film stock folder (e.g. `Kodak ▸ Portra 400 UC` or `Fuji ▸ Fortia SP`):
 - **Hover** down `01 Base`, `02 - -`, `03 -`, `04 +`, `05 ++` to preview each look live without creating layers.
-- **Click** once to apply. It creates a self-named Adjustment Layer (e.g. **`Fuji Fortia SP (- -)`**) at **`70%` Opacity**.
+- **Click** once to apply. It creates a self-named Adjustment Layer (e.g. `Fuji Fortia SP (- -)`) at **`70%` Opacity**.
 - *(Tip: While `Stack Styles` is ON, delete the previous film layer in **Layers & Masks** before clicking a new one if you want to swap stocks.)*
 
 ### 4. Tune Opacity & Optional Utilities (`_Utilities`)
 - Adjust the film layer's **Opacity** (`70%` default; pull down to `30–50%` for a subtle tint, or push up to `100%` for full character).
-- **Portraits in open shade:** If blue skylight or a vivid stock pushes skin slightly purplish-pink, stack **`_Utilities ▸ 01 Skin Tone (Warm & Even)`**. It adds a dedicated Adjustment Layer (`Hue +3.45`, `Uniformity Hue 50.5`) that warms and evens skin tones without touching White Balance, skies, or foliage—so you can `Copy/Apply` it across an entire roll.
+- **Portraits in open shade:** If blue skylight or a vivid stock pushes skin slightly purplish-pink, stack `_Utilities ▸ 01 Skin Tone (Warm & Even)`. It adds a dedicated Adjustment Layer (`Hue +3.45`, `Uniformity Hue 50.5`) that warms and evens skin tones without touching White Balance, skies, or foliage—so you can `Copy/Apply` it across an entire roll.
 
 ### 5. Finish with Optional Grain (`_Film Grain`)
-Pick a grain preset suited to your stock and sensor resolution (click **`00 Grain Off`** anytime to reset):
+Pick a grain preset suited to your stock and sensor resolution (click `00 Grain Off` anytime to reset):
 
 | Preset | Grain Type | Best Paired With |
 | :--- | :--- | :--- |
@@ -111,13 +110,13 @@ Because the 586 film styles carry no `FilmGrain*` tags, you can choose a grain p
 
 | Use Case | Recommended Stack | Why It Works |
 | :--- | :--- | :--- |
-| **Harsh Midday Street & Travel** | `02 Film Extra Shadow` + **`Kodak ▸ Portra 400 UC ▸ 02 -`** (`70%`) + `04 Tabular Modern` | Protects deep street shadows and bright sunlit skies while delivering punchy, nostalgic travel color. |
-| **Coastal, Nature & Outdoor Portraits** | `01 Film Standard` + **`Fuji ▸ Fortia SP ▸ 02 - -`** (`70%`) + **`01 Skin Tone (Warm & Even)`** | Rich pine greens, volcanic rocks, and teal water from Fuji's rare slide stock, with clean, warm skin tones in shade. |
-| **Everyday Warm Nostalgia** | `01 Film Standard` + **`Kodak ▸ Gold 200 ▸ 01 Base`** (or `03 -`, `10 Warm`) + `02 Soft Portrait` | Classic warm daylight character without the shadow crush of the original 2013 curve. |
-| **Airy Portraits & Soft Light** | `01 Film Standard` + **`Fuji ▸ 400H ▸ 01 Base`** or **`Kodak ▸ Portra 160 ▸ 01 Base`** | Flattering, low-contrast skin tones and gentle pastel highlights. |
-| **Landscapes & Golden Hour** | `01 Film Standard` + **`Kodak ▸ Ektar 100`** or **`Fuji ▸ Velvia 50 ▸ 11 Landscape`** + `01 Micro Slide` | Crisp reds, deep skies, and vivid foliage. |
-| **Blue Hour / Cinematic Cool** | `01 Film Standard` + **`Fuji ▸ T64`** or **`Kodak ▸ Portra 100T`** | Tungsten-balanced cool blue mood for dusk and overcast streets. |
-| **Classic Street Black & White** | `01 Film Standard` + **`Kodak ▸ TRI-X 400`** or **`Ilford ▸ HP5`** + `05 Silver Rich B&W` | Punchy photojournalism contrast (`Tri-X`) or wide-latitude street tones (`HP5`). |
+| **Harsh Midday Street & Travel** | `02 Film Extra Shadow` + `Kodak ▸ Portra 400 UC ▸ 02 -` (`70%`) + `04 Tabular Modern` | Protects deep street shadows and bright sunlit skies, with Portra UC's punchy color. |
+| **Coastal, Nature & Outdoor Portraits** | `01 Film Standard` + `Fuji ▸ Fortia SP ▸ 02 - -` (`70%`) + `01 Skin Tone (Warm & Even)` | Rich pine greens, volcanic rocks, and teal water from Fuji's rare slide stock, with clean, warm skin tones in shade. |
+| **Everyday Warm Nostalgia** | `01 Film Standard` + `Kodak ▸ Gold 200 ▸ 01 Base` (or `03 -`, `10 Warm`) + `02 Soft Portrait` | Classic warm daylight character without the shadow crush of the original 2013 curve. |
+| **Airy Portraits & Soft Light** | `01 Film Standard` + `Fuji ▸ 400H ▸ 01 Base` or `Kodak ▸ Portra 160 ▸ 01 Base` | Flattering, low-contrast skin tones and gentle pastel highlights. |
+| **Landscapes & Golden Hour** | `01 Film Standard` + `Kodak ▸ Ektar 100` or `Fuji ▸ Velvia 50 ▸ 11 Landscape` + `01 Micro Slide` | Crisp reds, deep skies, and vivid foliage. |
+| **Blue Hour / Cinematic Cool** | `01 Film Standard` + `Fuji ▸ T64` or `Kodak ▸ Portra 100T` | Tungsten-balanced cool blue mood for dusk and overcast streets. |
+| **Classic Street Black & White** | `01 Film Standard` + `Kodak ▸ TRI-X 400` or `Ilford ▸ HP5` + `05 Silver Rich B&W` | Punchy photojournalism contrast (`Tri-X`) or wide-latitude street tones (`HP5`). |
 
 ### Multi-Camera Tip (e.g. Mixing 40MP APS-C + 20MP Micro Four Thirds)
 - Apply the **exact same film layer** across both cameras—Capture One's native camera ICC profiles normalize both sensors beforehand.
@@ -133,13 +132,13 @@ Because the 586 film styles carry no `FilmGrain*` tags, you can choose a grain p
 | **Folder Structure** | 6 flat brand folders (up to 243 styles in one list; breaks scrolling) | **73** per-stock folders (`Kodak ▸ Gold 200`, `Fuji ▸ Velvia 50`, …; max 18 items per folder) |
 | **Sorting & Labels** | Redundant brand prefixes; `Base` buried at the bottom, `Cool +` above `Cool` | Clean numbered short labels (`01 Base`, `02 - -`, `03 -`, `04 +`, …) synced across filenames and XML `Name` tags |
 | **Layer Architecture** | Applied directly to Background (no Opacity slider, overwrites base edits) | Self-named 100%-filled **`<LDS>` Adjustment Layers** (e.g. `Kodak Portra 400 UC (-)`) starting at **`70%` Opacity** |
-| **2013 RGB S-Curves** | Harsh quarter-tone shadow crush (`25% → 13%`) on 130+ styles | Mathematically decomposed `R/G/B` curves: **100%** of each film's color split and matte endpoints preserved; interior S-curve contrast tamed to **25%** |
+| **2013 RGB S-Curves** | Harsh quarter-tone shadow crush (`25% → 13%`) on 130+ styles | Decomposed `R/G/B` curves: **100%** of each film's color split and matte endpoints preserved; interior S-curve contrast tamed to **25%** |
 | **Skin-Tone Bug** | Hardcoded `-16` saturation Skin Tone patch in all 586 files | Removed from all 586 files |
-| **Sharpening & HDR** | Overwrote `UsmAmount` (`0–40`), `UsmRadius`, `HighlightRecovery`, `ShadowRecovery` | Completely stripped—native camera RAW sharpening and your HDR edits stay untouched |
+| **Sharpening & HDR** | Overwrote `UsmAmount` (`0–40`), `UsmRadius`, `HighlightRecovery`, `ShadowRecovery` | Removed; native camera RAW sharpening and your HDR edits stay untouched |
 | **Zero-Value Resets** | Reset `Contrast="0"`, `Clarity="0"`, legacy `ClarityMethod="2"`, neutral `1;1;1` Color Balance, `1:1` curves, and 108 zero-shift HSL wedges | All no-op resets stripped; active Clarity upgraded to **`ClarityMethod="3"` (*Natural*)** |
 | **B&W → Color Switching** | Switching from a B&W style to a Color style left photos stuck in B&W | All 490 color styles explicitly set `BwEnabled="0"` for automatic color restore |
 | **Film Grain** | Legacy `Granularity="50"` baked into 534 styles | Extracted into **7 modular `_Film Grain` presets** (including `00 Grain Off`) tuned for high-res sensors |
-| **Modular Helpers** | None | Added camera-agnostic **`_Base Curves`** (5 curves) and **`_Utilities`** (`01 Skin Tone (Warm & Even)`) |
+| **Modular Helpers** | None | Added camera-agnostic `_Base Curves` (5 curves) and `_Utilities` (`01 Skin Tone (Warm & Even)`) |
 
 ---
 
@@ -147,25 +146,25 @@ Because the 586 film styles carry no `FilmGrain*` tags, you can choose a grain p
 
 ### Push / Pull & Matte Intensity (`- -` to `++++`)
 These do **not** move Capture One's Exposure slider—they adjust curve contrast, black-point matte lift, and color shift intensity:
-- **`- -` / `-`** — Subtler, cleaner look with true dark blacks (no matte shadow lift).
-- **`Base`** — Standard box-speed emulation.
-- **`+` / `++` / `+++` / `++++`** — Progressively stronger pushed film look with lifted matte shadows and deeper color/contrast shifts.
+- `- -` / `-` — Subtler, cleaner look with true dark blacks (no matte shadow lift).
+- `Base` — Standard box-speed emulation.
+- `+` / `++` / `+++` / `++++` — Progressively stronger pushed film look with lifted matte shadows and deeper color/contrast shifts.
 
 ### Emulsion Codes
-- **Kodak Portra:** **`NC`** = Natural Color (soft, muted), **`VC`** = Vivid Color (richer contrast/saturation), **`UC`** = Ultra Color (punchiest). Plain `Portra 160` / `400` are the modern unified stocks.
-- **`T`** — Tungsten-balanced film (*Portra 100T*, *Ektachrome 64T*, *Fuji T64*); gives daylight shots a cool blue cinematic cast.
-- **Kodak Ektachrome:** **`G`** = neutral fine grain, **`GX`** = warm-balanced, **`VS`** = Vivid Saturation.
-- **Fuji Pro:** **`160S`** = Soft (portrait), **`160C`** = Contrast (punchier).
-- **`Negative`** (*FP-100c Negative*, *Polaroid 665 Negative*) — Emulates the bleached & scanned negative from peel-apart instant film rather than the paper print.
-- **`Early Pull`** — Softer, lower-contrast instant film pulled apart before full development.
+- **Kodak Portra:** `NC` = Natural Color (soft, muted), `VC` = Vivid Color (richer contrast/saturation), `UC` = Ultra Color (punchiest). Plain `Portra 160` / `400` are the modern unified stocks.
+- `T` — Tungsten-balanced film (*Portra 100T*, *Ektachrome 64T*, *Fuji T64*); gives daylight shots a cool blue cinematic cast.
+- **Kodak Ektachrome:** `G` = neutral fine grain, `GX` = warm-balanced, `VS` = Vivid Saturation.
+- **Fuji Pro:** `160S` = Soft (portrait), `160C` = Contrast (punchier).
+- `Negative` (*FP-100c Negative*, *Polaroid 665 Negative*) — Emulates the bleached & scanned negative from peel-apart instant film rather than the paper print.
+- `Early Pull` — Softer, lower-contrast instant film pulled apart before full development.
 
 ### Tone & Scene Modifiers
-- **`HC`** — High Contrast.
-- **`Warm` / `Cool` / `Cold` / `Balance Warm` / `Balance Cool`** — Shifts color balance/curves without overriding your RAW White Balance slider.
-- **`Soft Highs`** — Rolls off highlights for creamier skies and bright skin tones.
-- **`Contrast +` / `Contrast-Fade +`** — Added midtone punch, or punch paired with lifted matte shadows.
-- **`Portrait` / `Landscape` / `Vibrant`** — Subject-tuned Color Editor adjustments.
-- **`Alt` / `(2)`** — Alternate lab-scanner profile (e.g. Frontier vs. Noritsu).
+- `HC` — High Contrast.
+- `Warm` / `Cool` / `Cold` / `Balance Warm` / `Balance Cool` — Shifts color balance/curves without overriding your RAW White Balance slider.
+- `Soft Highs` — Rolls off highlights for creamier skies and bright skin tones.
+- `Contrast +` / `Contrast-Fade +` — Added midtone punch, or punch paired with lifted matte shadows.
+- `Portrait` / `Landscape` / `Vibrant` — Subject-tuned Color Editor adjustments.
+- `Alt` / `(2)` — Alternate lab-scanner profile (e.g. Frontier vs. Noritsu).
 
 ---
 
