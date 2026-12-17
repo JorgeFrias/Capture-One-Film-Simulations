@@ -1,4 +1,4 @@
-# Capture One Film Simulations (Modernized Layered Pack)
+# Capture One Film Simulations Layered
 
 A modernized, organized, **Engine `1300` Adjustment Layer** edition of the **586** LoloChristen / VSCO film styles for **Capture One 16+**, plus modular **`_Base Curves`**, **`_Film Grain`**, and **`_Utilities`** helpers.
 
@@ -44,12 +44,12 @@ Clone (or download and unzip) this repository directly into your Capture One Cus
 - **macOS:**
   ```bash
   cd ~/Library/Application\ Support/Capture\ One/Styles
-  git clone https://github.com/JorgeFrias/Capture-One-Film-Simulations.git "Film Styles - Lolochristen (Layered)"
+  git clone https://github.com/JorgeFrias/Capture-One-Film-Simulations.git "Capture One Film Simulations Layered"
   ```
 - **Windows:**
   ```powershell
   cd "$env:LOCALAPPDATA\CaptureOne\Styles"
-  git clone https://github.com/JorgeFrias/Capture-One-Film-Simulations.git "Film Styles - Lolochristen (Layered)"
+  git clone https://github.com/JorgeFrias/Capture-One-Film-Simulations.git "Capture One Film Simulations Layered"
   ```
 
 Then in Capture One:
