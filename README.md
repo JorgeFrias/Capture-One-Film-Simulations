@@ -20,23 +20,6 @@ This repository fixes every one of those issues while preserving the authentic c
 
 ---
 
-## What Changed vs. the Original `lolochristen/CaptureOne_FilmStyles` Repo
-
-| Area | Original Repo (`Engine="900"`) | This Modernized Pack (`Engine="1300"`) |
-| :--- | :--- | :--- |
-| **Folder Structure** | 6 flat brand folders (up to 243 styles in one list; breaks scrolling) | **73** per-stock folders (`Kodak ▸ Gold 200`, `Fuji ▸ Velvia 50`, …; max 18 items per folder) |
-| **Sorting & Labels** | Redundant brand prefixes; `Base` buried at the bottom, `Cool +` above `Cool` | Clean numbered short labels (`01 Base`, `02 - -`, `03 -`, `04 +`, …) synced across filenames and XML `Name` tags |
-| **Layer Architecture** | Applied directly to Background (no Opacity slider, overwrites base edits) | Self-named 100%-filled **`<LDS>` Adjustment Layers** (e.g. `Kodak Portra 400 UC (-)`) starting at **`70%` Opacity** |
-| **2013 RGB S-Curves** | Harsh quarter-tone shadow crush (`25% → 13%`) on 130+ styles | Mathematically decomposed `R/G/B` curves: **100%** of each film's color split and matte endpoints preserved; interior S-curve contrast tamed to **25%** |
-| **Skin-Tone Bug** | Hardcoded `-16` saturation Skin Tone patch in all 586 files | Removed from all 586 files |
-| **Sharpening & HDR** | Overwrote `UsmAmount` (`0–40`), `UsmRadius`, `HighlightRecovery`, `ShadowRecovery` | Completely stripped—native camera RAW sharpening and your HDR edits stay untouched |
-| **Zero-Value Resets** | Reset `Contrast="0"`, `Clarity="0"`, legacy `ClarityMethod="2"`, neutral `1;1;1` Color Balance, `1:1` curves, and 108 zero-shift HSL wedges | All no-op resets stripped; active Clarity upgraded to **`ClarityMethod="3"` (*Natural*)** |
-| **B&W → Color Switching** | Switching from a B&W style to a Color style left photos stuck in B&W | All 490 color styles explicitly set `BwEnabled="0"` for automatic color restore |
-| **Film Grain** | Legacy `Granularity="50"` baked into 534 styles | Extracted into **7 modular `_Film Grain` presets** (including `00 Grain Off`) tuned for high-res sensors |
-| **Modular Helpers** | None | Added camera-agnostic **`_Base Curves`** (5 curves) and **`_Utilities`** (`01 Skin Tone (Warm & Even)`) |
-
----
-
 ## What's Inside
 
 ```text
@@ -133,6 +116,23 @@ Because the 586 film styles carry no `FilmGrain*` tags, you can choose a grain p
 - Apply the **exact same film layer** across both cameras—Capture One's native camera ICC profiles normalize both sensors beforehand.
 - Match **White Balance (`Kelvin` / `Tint`)** on Background (or use Capture One's **Match Look** tool) if one brand's Auto WB leans cooler/warmer.
 - On 20MP sensors (like Olympus/OM System MFT), step **one level finer** in `_Film Grain` (e.g. `01 Micro Slide` or `02 Soft Portrait`) so grain matches a 40MP camera's visual scale.
+
+---
+
+## What Changed vs. the Original `lolochristen/CaptureOne_FilmStyles` Repo
+
+| Area | Original Repo (`Engine="900"`) | This Modernized Pack (`Engine="1300"`) |
+| :--- | :--- | :--- |
+| **Folder Structure** | 6 flat brand folders (up to 243 styles in one list; breaks scrolling) | **73** per-stock folders (`Kodak ▸ Gold 200`, `Fuji ▸ Velvia 50`, …; max 18 items per folder) |
+| **Sorting & Labels** | Redundant brand prefixes; `Base` buried at the bottom, `Cool +` above `Cool` | Clean numbered short labels (`01 Base`, `02 - -`, `03 -`, `04 +`, …) synced across filenames and XML `Name` tags |
+| **Layer Architecture** | Applied directly to Background (no Opacity slider, overwrites base edits) | Self-named 100%-filled **`<LDS>` Adjustment Layers** (e.g. `Kodak Portra 400 UC (-)`) starting at **`70%` Opacity** |
+| **2013 RGB S-Curves** | Harsh quarter-tone shadow crush (`25% → 13%`) on 130+ styles | Mathematically decomposed `R/G/B` curves: **100%** of each film's color split and matte endpoints preserved; interior S-curve contrast tamed to **25%** |
+| **Skin-Tone Bug** | Hardcoded `-16` saturation Skin Tone patch in all 586 files | Removed from all 586 files |
+| **Sharpening & HDR** | Overwrote `UsmAmount` (`0–40`), `UsmRadius`, `HighlightRecovery`, `ShadowRecovery` | Completely stripped—native camera RAW sharpening and your HDR edits stay untouched |
+| **Zero-Value Resets** | Reset `Contrast="0"`, `Clarity="0"`, legacy `ClarityMethod="2"`, neutral `1;1;1` Color Balance, `1:1` curves, and 108 zero-shift HSL wedges | All no-op resets stripped; active Clarity upgraded to **`ClarityMethod="3"` (*Natural*)** |
+| **B&W → Color Switching** | Switching from a B&W style to a Color style left photos stuck in B&W | All 490 color styles explicitly set `BwEnabled="0"` for automatic color restore |
+| **Film Grain** | Legacy `Granularity="50"` baked into 534 styles | Extracted into **7 modular `_Film Grain` presets** (including `00 Grain Off`) tuned for high-res sensors |
+| **Modular Helpers** | None | Added camera-agnostic **`_Base Curves`** (5 curves) and **`_Utilities`** (`01 Skin Tone (Warm & Even)`) |
 
 ---
 
