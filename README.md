@@ -1,19 +1,62 @@
 # Capture One Film Simulations (Modernized Layered Pack)
 
-A modernized, organized, **Engine `1300` Adjustment Layer** edition of the 586 LoloChristen / VSCO film styles for Capture One 16+, tuned for modern high-resolution sensors (such as 40MP Fujifilm X-Trans V) and compatible with any camera supported by Capture One.
+A modernized, organized, **Engine `1300` Adjustment Layer** edition of the **586** LoloChristen / VSCO film styles for **Capture One 16+**, plus modular **`_Base Curves`**, **`_Film Grain`**, and **`_Utilities`** helpers.
 
-## What's Inside
-
-- **`_Base Curves/`** — 5 camera-agnostic 1-click base tone curves (`Film Standard`, `Film Extra Shadow`, `Film High Contrast`, `Linear Response`, `Auto`).
-- **`_Film Grain/`** — 7 modular film grain presets tuned for modern high-resolution sensors (including `00 Grain Off`).
-- **`_Utilities/`** — Stackable helper Adjustment Layers (starting with `01 Skin Tone (Warm & Even)` to counter cool/magenta skin casts in open shade).
-- **`Agfa/`, `Fuji/`, `Ilford/`, `Kodak/`, `Polaroid/`, `PX/`** — All **586** film styles organized into **73** individual film stock folders with clean numbered short labels (`01 Base`, `02 - -`, `03 -`, `04 +`, …) so Capture One's Styles menu stays compact and properly sorted.
+Built and validated on **40MP Fujifilm X-Trans V (X-E5)** and **20MP Micro Four Thirds (Olympus E-M5 Mark III)** RAW files, and designed to work cleanly across any camera supported by Capture One.
 
 ---
 
-## Installation
+## Why This Exists
 
-Clone (or download and unzip) this repository directly into your Capture One Custom Styles folder:
+Finding reliable, consistent, free film style packs for modern Capture One is surprisingly hard. Most widely shared community packs—including the original 2016 LoloChristen conversion of Lightroom VSCO presets—were built for **Capture One 9 (`Engine="900"`)** and 16–20MP sensors. When used in Capture One 16+ today, they suffer from a handful of frustrating issues:
+
+- **Broken scrolling & chaotic sorting:** Hundreds of styles dumped flat inside `Kodak/` (243 files) and `Fuji/` (164 files), with Capture One's filename sort pushing base styles to the very bottom.
+- **Hidden destructive overrides:** Every style overwrites your camera's native RAW sharpening down to `0–40`, resets your Highlight/Shadow Recovery, resets Contrast/Clarity to `0`, and switches Clarity off Capture One's modern *Natural* method.
+- **A hidden skin-tone bug:** All 586 original `.costyle` files accidentally carried an identical leftover Skin Tone Color Editor patch (`RGB 174, 139, 97`, `Saturation -16`) from the original conversion template, dulling warm skin and golden-hour tones even on landscape and B&W styles.
+- **Aggressive 2013 RGB S-curves:** Heavy Lightroom-era S-curves (pulling quarter-tone shadows from `25% → 13%`) stack on top of Capture One's `Film Standard` curve and crush shadows in sunlit scenes.
+- **No non-destructive layer workflow:** Styles dumped directly onto Background with no Opacity control and coarse `Granularity="50"` grain baked in.
+
+This repository fixes every one of those issues while preserving the authentic color science of all 586 film stocks.
+
+---
+
+## What Changed vs. the Original `lolochristen/CaptureOne_FilmStyles` Repo
+
+| Area | Original Repo (`Engine="900"`) | This Modernized Pack (`Engine="1300"`) |
+| :--- | :--- | :--- |
+| **Folder Structure** | 6 flat brand folders (up to 243 styles in one list; breaks scrolling) | **73** per-stock folders (`Kodak ▸ Gold 200`, `Fuji ▸ Velvia 50`, …; max 18 items per folder) |
+| **Sorting & Labels** | Redundant brand prefixes; `Base` buried at the bottom, `Cool +` above `Cool` | Clean numbered short labels (`01 Base`, `02 - -`, `03 -`, `04 +`, …) synced across filenames and XML `Name` tags |
+| **Layer Architecture** | Applied directly to Background (no Opacity slider, overwrites base edits) | Self-named 100%-filled **`<LDS>` Adjustment Layers** (e.g. `Kodak Portra 400 UC (-)`) starting at **`70%` Opacity** |
+| **2013 RGB S-Curves** | Harsh quarter-tone shadow crush (`25% → 13%`) on 130+ styles | Mathematically decomposed `R/G/B` curves: **100%** of each film's color split and matte endpoints preserved; interior S-curve contrast tamed to **25%** |
+| **Skin-Tone Bug** | Hardcoded `-16` saturation Skin Tone patch in all 586 files | Removed from all 586 files |
+| **Sharpening & HDR** | Overwrote `UsmAmount` (`0–40`), `UsmRadius`, `HighlightRecovery`, `ShadowRecovery` | Completely stripped—native camera RAW sharpening and your HDR edits stay untouched |
+| **Zero-Value Resets** | Reset `Contrast="0"`, `Clarity="0"`, legacy `ClarityMethod="2"`, neutral `1;1;1` Color Balance, `1:1` curves, and 108 zero-shift HSL wedges | All no-op resets stripped; active Clarity upgraded to **`ClarityMethod="3"` (*Natural*)** |
+| **B&W → Color Switching** | Switching from a B&W style to a Color style left photos stuck in B&W | All 490 color styles explicitly set `BwEnabled="0"` for automatic color restore |
+| **Film Grain** | Legacy `Granularity="50"` baked into 534 styles | Extracted into **7 modular `_Film Grain` presets** (including `00 Grain Off`) tuned for high-res sensors |
+| **Modular Helpers** | None | Added camera-agnostic **`_Base Curves`** (5 curves) and **`_Utilities`** (`01 Skin Tone (Warm & Even)`) |
+
+---
+
+## What's Inside
+
+```text
+.
+├── _Base Curves/       # 5 camera-agnostic 1-click base curves (Film Standard, Extra Shadow, Linear, Auto…)
+├── _Film Grain/        # 7 modular film grain presets (00 Grain Off → 06 Pushed High ISO)
+├── _Utilities/         # Stackable helper layers (01 Skin Tone Warm & Even)
+├── Agfa/               # 10 film stocks (87 styles) — Vista, Ultra, Scala, RSX, Optima, Portrait XPS
+├── Fuji/               # 23 film stocks (164 styles) — 400H, Velvia, Provia, Astia, Fortia SP, Superia, Neopan, FP-100c…
+├── Ilford/             # 3 film stocks (12 styles) — HP5, Delta 3200, Pan F Plus 50
+├── Kodak/              # 29 film stocks (243 styles) — Portra, Gold, Ektar, UltraMax, Ektachrome, Tri-X, T-Max…
+├── Polaroid/           # 5 film stocks (41 styles) — 665, 669, 690, Time-Zero (Expired)
+└── PX/                 # 3 film stocks (39 styles) — PX-70, PX-680, PX-100UV+
+```
+
+---
+
+## Installation & One-Time Setup
+
+Clone (or download and unzip) this repository directly into your Capture One Custom Styles directory:
 
 - **macOS:**
   ```bash
@@ -26,63 +69,80 @@ Clone (or download and unzip) this repository directly into your Capture One Cus
   git clone https://github.com/JorgeFrias/Capture-One-Film-Simulations.git "Film Styles - Lolochristen (Layered)"
   ```
 
-Then:
-1. Restart Capture One.
-2. In the **Styles and Presets** tool, click the **`...`** menu in the top-right corner and enable **`Stack Styles`** so you can combine `_Base Curves` + any Film Style + `_Film Grain`.
+Then in Capture One:
+1. **Restart Capture One** so it indexes the new folder cleanly.
+2. In the **Styles and Presets** tool, click the **`...`** menu in the top-right corner and enable **`Stack Styles`**.
+   - *Why:* Stacking lets you combine **`_Base Curves`** + any **Layered Film Style** + **`_Utilities`** + **`_Film Grain`** without one erasing the others.
 
 ---
 
-## Recommended 5-Step Editing Workflow
+## How to Use It (5-Step Modular Workflow)
 
-### 1. Set Base Exposure & White Balance (Background)
-On the **Background** layer, balance **Exposure**, **White Balance**, and **Highlight / Shadow Recovery** first. These layered styles never touch Exposure, White Balance, Sharpening, or HDR recovery, so your base edits stay intact.
+### 1. Balance Your Photo on Background First
+On the **Background (`Image Layer`)**, set your **Exposure**, **White Balance**, and **Highlight / Shadow Recovery**. Because the layered styles never touch Exposure, White Balance, Sharpening, or HDR, your base adjustments stay completely untouched.
 
-### 2. Prep Your Base Curve (`_Base Curves`)
-Open **`_Base Curves`**:
-- **`01 Film Standard`** — Best default neutral baseline for third-party film styles (prevents double-grading on top of an in-camera Fujifilm Film Simulation).
-- **`02 Film Extra Shadow`** — Opens up deep shadows for harsh sunlight or backlit scenes.
-- **`03 Film High Contrast`** — Punchier neutral starting point.
-- **`04 Linear Response`** — Flat maximum-dynamic-range canvas for manual tone mapping.
-- **`05 Auto (In-Camera Sim)`** — Switches back to whatever Fujifilm Film Simulation was used in-camera.
+### 2. Pick a Base Curve (`_Base Curves`)
+- **`01 Film Standard`** — Default neutral starting point (especially useful on Fujifilm cameras so third-party styles don't double-grade on top of an in-camera Film Simulation).
+- **`02 Film Extra Shadow`** — Best for harsh midday sunlight, backlit scenes, or high-contrast street photos.
+- **`03 Film High Contrast`** — Snappier baseline contrast.
+- **`04 Linear Response`** — Flat maximum-dynamic-range canvas (pair with `+0.5` to `+0.8` Exposure on Background).
+- **`05 Auto (In-Camera Sim)`** — 1-click return to your camera's default / in-camera Fujifilm Film Simulation.
 
-> **Works on any camera:** `_Base Curves` presets only set `FilmCurve` and omit `ICCProfile`, so Capture One automatically maps the curve to any camera (Fujifilm, Sony, Canon, Nikon, Leica, etc.) while keeping that camera's native ICC profile (`ProStandard` or `Generic`).
+> **Multi-camera safe:** `_Base Curves` presets only set `FilmCurve` and omit `ICCProfile`, so Capture One maps the curve automatically to any camera (Fujifilm, Olympus/OM System, Sony, Canon, Nikon, Leica, etc.) while keeping that camera's native ICC profile (`ProStandard` or `Generic`).
 
 ### 3. Audition by Hovering, Then Click One Film Style
-Expand any film stock folder (e.g. `Kodak ▸ Gold 200` or `Fuji ▸ Velvia 50`):
-- **Hover** your cursor down `01 Base`, `02 - -`, `03 -`, `04 +`, `05 ++` to live-preview each look without adding layers.
-- **Click** once to apply. It creates a self-named 100%-filled Adjustment Layer (e.g. **`Kodak Gold 200 (+)`**) in the **Layers** panel.
-- To swap to a different film stock while `Stack Styles` is enabled, delete the previous film layer in the **Layers** panel before clicking a new one.
+Expand any film stock folder (e.g. `Kodak ▸ Portra 400 UC` or `Fuji ▸ Fortia SP`):
+- **Hover** down `01 Base`, `02 - -`, `03 -`, `04 +`, `05 ++` to preview each look live without creating layers.
+- **Click** once to apply. It creates a self-named Adjustment Layer (e.g. **`Fuji Fortia SP (- -)`**) at **`70%` Opacity**.
+- *(Tip: While `Stack Styles` is ON, delete the previous film layer in **Layers & Masks** before clicking a new one if you want to swap stocks.)*
 
-### 4. Dial in Layer Opacity
-Each layered style starts at **`70%` Opacity** by default so it lands naturally out of the box—push it up to `100%` for full intensity or pull it down to `30–50%` for a subtle color tint. Toggle the layer visibility for instant Before/After checks, or mask the grade off skin tones or skies.
+### 4. Tune Opacity & Optional Utilities (`_Utilities`)
+- Adjust the film layer's **Opacity** (`70%` default; pull down to `30–50%` for a subtle tint, or push up to `100%` for full character).
+- **Portraits in open shade:** If blue skylight or a vivid stock pushes skin slightly purplish-pink, stack **`_Utilities ▸ 01 Skin Tone (Warm & Even)`**. It adds a dedicated Adjustment Layer (`Hue +3.45`, `Uniformity Hue 50.5`) that warms and evens skin tones without touching White Balance, skies, or foliage—so you can `Copy/Apply` it across an entire roll.
 
-### 5. Add Optional Grain (`_Film Grain`)
-Open **`_Film Grain`** and pick a grain profile suited to your stock:
+### 5. Finish with Optional Grain (`_Film Grain`)
+Pick a grain preset suited to your stock and sensor resolution (click **`00 Grain Off`** anytime to reset):
 
 | Preset | Grain Type | Best Paired With |
 | :--- | :--- | :--- |
 | `00 Grain Off` | Soft (`0`) | Instant grain reset |
-| `01 Micro Slide (ISO 50-100)` | Tabular | Velvia 50, Provia 100F, Ektar 100 |
+| `01 Micro Slide (ISO 50-100)` | Tabular | Velvia 50, Provia 100F, Fortia SP, Ektar 100 *(also great on 20MP sensors)* |
 | `02 Soft Portrait (ISO 160-200)` | Soft | Portra 160, Gold 200, Fuji 160S |
 | `03 Classic 35mm (ISO 400)` | Soft | Portra 400, Fuji 400H, UltraMax 400 |
-| `04 Tabular Modern (ISO 400-800)` | Tabular | Portra 800, T-Max, Ilford Delta |
+| `04 Tabular Modern (ISO 400-800)` | Tabular | Portra 400 UC, Portra 800, T-Max, Ilford Delta |
 | `05 Silver Rich B&W (ISO 400)` | Silver Rich | Tri-X 400, Ilford HP5, Neopan 400 |
 | `06 Pushed High ISO (1600-3200)` | Harsh | Neopan 1600, Superia 1600, Delta 3200 |
 
-Because the 586 film styles no longer carry `FilmGrain*` tags, you can pick a grain preset once and freely switch film styles without losing your grain.
+Because the 586 film styles carry no `FilmGrain*` tags, you can choose a grain preset once and freely switch film styles without losing your grain.
 
-### Optional: Fix Cool / Magenta Skin in Open Shade (`_Utilities`)
-If a portrait shot in open shade (or paired with a punchy stock like `Portra 400 UC` or `Ektar 100`) leans slightly purplish-pink on skin, stack **`_Utilities ▸ 01 Skin Tone (Warm & Even)`**. It adds a dedicated `Skin Tone (Warm & Even)` Adjustment Layer that gently warms and evens out skin hues (`Hue +3.45`, `Uniformity Hue 50.5`) without affecting White Balance, skies, or foliage.
+---
+
+## Tested Use Cases & Starting Recipes
+
+| Use Case | Recommended Stack | Why It Works |
+| :--- | :--- | :--- |
+| **Harsh Midday Street & Travel** | `02 Film Extra Shadow` + **`Kodak ▸ Portra 400 UC ▸ 02 -`** (`70%`) + `04 Tabular Modern` | Protects deep street shadows and bright sunlit skies while delivering punchy, nostalgic travel color. |
+| **Coastal, Nature & Outdoor Portraits** | `01 Film Standard` + **`Fuji ▸ Fortia SP ▸ 02 - -`** (`70%`) + **`01 Skin Tone (Warm & Even)`** | Rich pine greens, volcanic rocks, and teal water from Fuji's rare slide stock, with clean, warm skin tones in shade. |
+| **Everyday Warm Nostalgia** | `01 Film Standard` + **`Kodak ▸ Gold 200 ▸ 01 Base`** (or `03 -`, `10 Warm`) + `02 Soft Portrait` | Classic warm daylight character without the shadow crush of the original 2013 curve. |
+| **Airy Portraits & Soft Light** | `01 Film Standard` + **`Fuji ▸ 400H ▸ 01 Base`** or **`Kodak ▸ Portra 160 ▸ 01 Base`** | Flattering, low-contrast skin tones and gentle pastel highlights. |
+| **Landscapes & Golden Hour** | `01 Film Standard` + **`Kodak ▸ Ektar 100`** or **`Fuji ▸ Velvia 50 ▸ 11 Landscape`** + `01 Micro Slide` | Crisp reds, deep skies, and vivid foliage. |
+| **Blue Hour / Cinematic Cool** | `01 Film Standard` + **`Fuji ▸ T64`** or **`Kodak ▸ Portra 100T`** | Tungsten-balanced cool blue mood for dusk and overcast streets. |
+| **Classic Street Black & White** | `01 Film Standard` + **`Kodak ▸ TRI-X 400`** or **`Ilford ▸ HP5`** + `05 Silver Rich B&W` | Punchy photojournalism contrast (`Tri-X`) or wide-latitude street tones (`HP5`). |
+
+### Multi-Camera Tip (e.g. Mixing 40MP APS-C + 20MP Micro Four Thirds)
+- Apply the **exact same film layer** across both cameras—Capture One's native camera ICC profiles normalize both sensors beforehand.
+- Match **White Balance (`Kelvin` / `Tint`)** on Background (or use Capture One's **Match Look** tool) if one brand's Auto WB leans cooler/warmer.
+- On 20MP sensors (like Olympus/OM System MFT), step **one level finer** in `_Film Grain` (e.g. `01 Micro Slide` or `02 Soft Portrait`) so grain matches a 40MP camera's visual scale.
 
 ---
 
 ## Film Style Suffixes & Emulsion Codes
 
 ### Push / Pull & Matte Intensity (`- -` to `++++`)
-These do **not** change Capture One's Exposure slider—they adjust RGB curves, black-point matte lift, color shift intensity, and contrast:
-- **`- -` / `-`** — Subtler, cleaner film look with true dark blacks (no matte shadow lift).
+These do **not** move Capture One's Exposure slider—they adjust curve contrast, black-point matte lift, and color shift intensity:
+- **`- -` / `-`** — Subtler, cleaner look with true dark blacks (no matte shadow lift).
 - **`Base`** — Standard box-speed emulation.
-- **`+` / `++` / `+++` / `++++`** — Progressively stronger pushed film look with lifted matte blacks and deeper color/contrast shifts.
+- **`+` / `++` / `+++` / `++++`** — Progressively stronger pushed film look with lifted matte shadows and deeper color/contrast shifts.
 
 ### Emulsion Codes
 - **Kodak Portra:** **`NC`** = Natural Color (soft, muted), **`VC`** = Vivid Color (richer contrast/saturation), **`UC`** = Ultra Color (punchiest). Plain `Portra 160` / `400` are the modern unified stocks.
@@ -102,18 +162,7 @@ These do **not** change Capture One's Exposure slider—they adjust RGB curves, 
 
 ---
 
-## Key Upgrades Over the Original `Engine="900"` Pack
-
-1. **Organized & Properly Sorted:** Grouped 586 flat styles into 73 per-stock folders with numbered short labels (`01 Base`, `02 - -`, `03 -`, `04 +`, …) to fix Capture One scrolling overflow and filename sort quirks.
-2. **Skin-Tone Desaturation Bug Fixed:** Removed the accidental converter template patch (`RGB 174, 139, 97`, `Saturation -16`) present across all 586 original styles.
-3. **Tamed 2013 RGB S-Curves:** Decomposed `GradationCurveRed/Green/Blue` into shared luminance contrast vs. R/G/B channel color split—preserving **100%** of each film's color cast (and matte black-point lift) while scaling the harsh 2013 Lightroom S-curve down to **25%** so shadows don't crush on Capture One's `Film Standard` curve.
-4. **No Sharpening or HDR Overrides:** Stripped `UsmAmount`, `UsmRadius`, `HighlightRecovery`, and `ShadowRecovery` so native camera RAW sharpening and your dynamic-range edits stay untouched.
-5. **Engine `1300`, Natural Clarity & Clean Layers (`70%` Opacity):** Upgraded to `Engine="1300"` and `ClarityMethod="3"` (*Natural*), stripped zero/neutral no-op resets and zero-shift Color Editor wedges, moved grading into self-named 100%-filled `<LDS>` Adjustment Layers starting at `70%` opacity, and added `BwEnabled="0"` to all 490 color styles so switching from a B&W stock back to a color stock never gets stuck in B&W.
-6. **Modular Grain & Base Curves:** Extracted legacy `Granularity="50"` grain into 7 modular `_Film Grain` presets and added 5 camera-agnostic `_Base Curves` presets.
-
----
-
 ## Credits & License
 
 - **Original Film Styles:** Based on [`lolochristen/CaptureOne_FilmStyles`](https://github.com/lolochristen/CaptureOne_FilmStyles) (MIT License).
-- All modernized `Engine="1300"` layered adaptations, curve decompositions, `_Base Curves`, `_Film Grain`, and documentation in this repository are released under the **MIT License**.
+- All modernized `Engine="1300"` layered adaptations, RGB curve decompositions, `_Base Curves`, `_Film Grain`, `_Utilities`, and documentation in this repository are released under the **MIT License**.
