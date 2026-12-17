@@ -6,6 +6,20 @@ Built and validated on 40MP Fujifilm X-Trans V (X-E5) and 20MP Micro Four Thirds
 
 ---
 
+## Sample Results
+
+Each image is split down the middle: Capture One's default rendering on the left, a layered film style on the right. Shot in Korea on the Fujifilm X-E5 and Olympus E-M5 Mark III.
+
+All five use the same stack: `01 Film Standard` + `Fuji ▸ Fortia SP ▸ 02 - -` (`70%`) + `01 Skin Tone (Warm & Even)` (`100%`) + `02 Soft Portrait (ISO 160-200)`.
+
+![Garden courtyard: original vs. film style](.github/samples/korea-01.jpg)
+![Shopping street: original vs. film style](.github/samples/korea-02.jpg)
+![Street vendor: original vs. film style](.github/samples/korea-03.jpg)
+![Mountain and park: original vs. film style](.github/samples/korea-04.jpg)
+![Evening market street: original vs. film style](.github/samples/korea-05.jpg)
+
+---
+
 ## Why This Exists
 
 Finding reliable, consistent, free film style packs for modern Capture One is surprisingly hard. Most widely shared community packs—including the original 2016 LoloChristen conversion of Lightroom VSCO presets—were built for **Capture One 9 (`Engine="900"`)** and 16–20MP sensors. When used in Capture One 16+ today, they suffer from a handful of frustrating issues:
