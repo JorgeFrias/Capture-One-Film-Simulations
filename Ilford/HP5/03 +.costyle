@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="BwBlue" V="30.0000019073486" />
+	<E K="BwCyan" V="-10" />
+	<E K="BwDarkHue" V="341.411987304688" />
+	<E K="BwDarkSaturation" V="0" />
+	<E K="BwEnabled" V="1" />
+	<E K="BwGreen" V="-20" />
+	<E K="BwLightHue" V="341.411987304688" />
+	<E K="BwLightSaturation" V="0" />
+	<E K="BwMagenta" V="35" />
+	<E K="BwRed" V="2.5" />
+	<E K="BwYellow" V="-2.5" />
+	<E K="Name" V="03 +" />
+	<E K="UUID" V="4B047498-A039-54BD-ABA0-1211FE2F8844" />
+</SL>
+<LDS>
+	<LD>
+		<LA>
+			<E K="ColorBalanceHighlight" V="0.9375;0.9375;0.9375" />
+			<E K="ColorBalanceMidtone" V="1.11111104488373;1.11111104488373;1.11111104488373" />
+			<E K="ColorBalanceShadow" V="0.875;0.875;0.875" />
+			<E K="Enabled" V="1" />
+			<E K="GradationCurve" V="0,0.133332997560501;0.447059005498886,0.494118005037308;0.784313976764679,0.80392199754715;1,0.984314024448395" />
+			<E K="GradationCurveY" V="0,0;0.200000002980232,0.200000002980232;0.400000005960464,0.39750000834465;0.600000023841858,0.596499979496002;0.800000011920929,0.796500027179718;1,1" />
+			<E K="Highlight" V="1;1;1;1" />
+			<E K="Midtone" V="0;0;0;0.0018250000430271" />
+			<E K="Name" V="Ilford HP5 (+)" />
+			<E K="Opacity" V="70" />
+			<E K="TargetHighlight" V="1;1;1;0.991715013980865" />
+		</LA>
+		<MDS>
+			<MD>
+				<E K="BlendMode" V="0" />
+				<E K="Density" V="1" />
+				<E K="MaskType" V="1" />
+			</MD>
+		</MDS>
+	</LD>
+</LDS>

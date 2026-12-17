@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="BwBlue" V="42.5" />
+	<E K="BwCyan" V="10" />
+	<E K="BwDarkHue" V="341.411987304688" />
+	<E K="BwDarkSaturation" V="0" />
+	<E K="BwEnabled" V="1" />
+	<E K="BwGreen" V="-20" />
+	<E K="BwLightHue" V="341.411987304688" />
+	<E K="BwLightSaturation" V="0" />
+	<E K="BwMagenta" V="52.5" />
+	<E K="BwRed" V="16" />
+	<E K="BwYellow" V="-9" />
+	<E K="ClarityMethod" V="3" />
+	<E K="Name" V="07 Early Pull" />
+	<E K="UUID" V="7FF8B212-7520-577B-8729-AABCD260DA84" />
+</SL>
+<LDS>
+	<LD>
+		<LA>
+			<E K="Clarity" V="-10" />
+			<E K="ClarityStructure" V="-3.33333301544189" />
+			<E K="Enabled" V="1" />
+			<E K="GradationCurve" V="0,0.203922003507614;0.200000002980232,0.180391997098923;0.611765027046204,0.623529016971588;1,0.866666972637177" />
+			<E K="GradationCurveY" V="0,0;0.200000002980232,0.200000002980232;0.400000005960464,0.395000010728836;0.600000023841858,0.592999994754791;0.800000011920929,0.792999982833862;1,1" />
+			<E K="Highlight" V="1;1;1;1" />
+			<E K="Midtone" V="0;0;0;0.00365000008605421" />
+			<E K="Name" V="Fuji FP-3000b Negative (Early Pull)" />
+			<E K="Opacity" V="70" />
+			<E K="Shadow" V="0;0;0;0.0472729988396168" />
+			<E K="TargetHighlight" V="1;1;1;0.983430027961731" />
+		</LA>
+		<MDS>
+			<MD>
+				<E K="BlendMode" V="0" />
+				<E K="Density" V="1" />
+				<E K="MaskType" V="1" />
+			</MD>
+		</MDS>
+	</LD>
+</LDS>

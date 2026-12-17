@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="BwBlue" V="10" />
+	<E K="BwCyan" V="0" />
+	<E K="BwDarkHue" V="341.411987304688" />
+	<E K="BwDarkSaturation" V="0" />
+	<E K="BwEnabled" V="1" />
+	<E K="BwGreen" V="-20" />
+	<E K="BwLightHue" V="341.411987304688" />
+	<E K="BwLightSaturation" V="0" />
+	<E K="BwMagenta" V="20" />
+	<E K="BwRed" V="5" />
+	<E K="BwYellow" V="-5" />
+	<E K="ClarityMethod" V="3" />
+	<E K="Name" V="08 Contrast-Fade +" />
+	<E K="UUID" V="7D806E3F-25C6-5171-A748-FB11B75A88FC" />
+</SL>
+<LDS>
+	<LD>
+		<LA>
+			<E K="Clarity" V="-5" />
+			<E K="ClarityStructure" V="-1.66666698455811" />
+			<E K="Enabled" V="1" />
+			<E K="GradationCurve" V="0,0.0980390012264252;0.156863003969193,0.149020001292229;0.349020004272461,0.329412013292313;0.866666972637177,0.917647004127502;1,0.984314024448395" />
+			<E K="GradationCurveY" V="0,0;0.200000002980232,0.204999998211861;0.400000005960464,0.395999997854233;0.600000023841858,0.58950001001358;0.800000011920929,0.789499998092651;1,1" />
+			<E K="Highlight" V="1;1;1;1" />
+			<E K="Midtone" V="0;0;0;0.00730000017210841" />
+			<E K="Name" V="Fuji Neopan 400 (Contrast-Fade +)" />
+			<E K="Opacity" V="70" />
+			<E K="TargetHighlight" V="1;1;1;0.966859996318817" />
+		</LA>
+		<MDS>
+			<MD>
+				<E K="BlendMode" V="0" />
+				<E K="Density" V="1" />
+				<E K="MaskType" V="1" />
+			</MD>
+		</MDS>
+	</LD>
+</LDS>

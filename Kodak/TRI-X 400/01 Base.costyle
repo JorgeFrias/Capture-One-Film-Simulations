@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="BwBlue" V="20" />
+	<E K="BwCyan" V="25" />
+	<E K="BwDarkHue" V="341.411987304688" />
+	<E K="BwDarkSaturation" V="0" />
+	<E K="BwEnabled" V="1" />
+	<E K="BwGreen" V="-20" />
+	<E K="BwLightHue" V="341.411987304688" />
+	<E K="BwLightSaturation" V="0" />
+	<E K="BwMagenta" V="45.0000038146973" />
+	<E K="BwRed" V="-10" />
+	<E K="BwYellow" V="0" />
+	<E K="Name" V="01 Base" />
+	<E K="UUID" V="14F77674-378A-5BF3-85D8-01287D69073B" />
+</SL>
+<LDS>
+	<LD>
+		<LA>
+			<E K="ColorBalanceHighlight" V="0.949999988079071;0.949999988079071;0.949999988079071" />
+			<E K="ColorBalanceMidtone" V="1.17647099494934;1.17647099494934;1.17647099494934" />
+			<E K="ColorBalanceShadow" V="0.912500023841858;0.912500023841858;0.912500023841858" />
+			<E K="Enabled" V="1" />
+			<E K="GradationCurve" V="0,0.0431369990110397;0.23921599984169,0.266667008399963;1,0.992156982421875" />
+			<E K="GradationCurveY" V="0,0;0.200000002980232,0.200000002980232;0.400000005960464,0.389999985694885;0.600000023841858,0.586000025272369;0.800000011920929,0.78600001335144;1,1" />
+			<E K="Name" V="Kodak TRI-X 400" />
+			<E K="Opacity" V="70" />
+		</LA>
+		<MDS>
+			<MD>
+				<E K="BlendMode" V="0" />
+				<E K="Density" V="1" />
+				<E K="MaskType" V="1" />
+			</MD>
+		</MDS>
+	</LD>
+</LDS>

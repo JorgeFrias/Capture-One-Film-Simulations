@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="BwBlue" V="5" />
+	<E K="BwCyan" V="0" />
+	<E K="BwDarkHue" V="341.411987304688" />
+	<E K="BwDarkSaturation" V="0" />
+	<E K="BwEnabled" V="1" />
+	<E K="BwGreen" V="-10" />
+	<E K="BwLightHue" V="341.411987304688" />
+	<E K="BwLightSaturation" V="0" />
+	<E K="BwMagenta" V="10" />
+	<E K="BwRed" V="0" />
+	<E K="BwYellow" V="-10" />
+	<E K="Name" V="04 +" />
+	<E K="UUID" V="F9012CA7-4750-5445-8223-AF6AD360EC8C" />
+</SL>
+<LDS>
+	<LD>
+		<LA>
+			<E K="ColorBalanceHighlight" V="1;1;1" />
+			<E K="ColorBalanceMidtone" V="1.03896105289459;1.03896105289459;1.03896105289459" />
+			<E K="ColorBalanceShadow" V="0.912500023841858;0.912500023841858;0.912500023841858" />
+			<E K="Enabled" V="1" />
+			<E K="GradationCurve" V="0,0.0470589995384216;0.180391997098923,0.172548994421959;0.807843029499054,0.792156994342804;1,1" />
+			<E K="GradationCurveY" V="0,0;0.200000002980232,0.202500000596046;0.400000005960464,0.391750007867813;0.600000023841858,0.586000025272369;0.800000011920929,0.78600001335144;1,1" />
+			<E K="Highlight" V="1;1;1;1" />
+			<E K="Midtone" V="0;0;0;0.00730000017210841" />
+			<E K="Name" V="Kodak Plus-X 125 (+)" />
+			<E K="Opacity" V="70" />
+			<E K="TargetHighlight" V="1;1;1;0.966859996318817" />
+		</LA>
+		<MDS>
+			<MD>
+				<E K="BlendMode" V="0" />
+				<E K="Density" V="1" />
+				<E K="MaskType" V="1" />
+			</MD>
+		</MDS>
+	</LD>
+</LDS>

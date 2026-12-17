@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="BwBlue" V="-2" />
+	<E K="BwCyan" V="-20" />
+	<E K="BwDarkHue" V="341.411987304688" />
+	<E K="BwDarkSaturation" V="0" />
+	<E K="BwEnabled" V="1" />
+	<E K="BwGreen" V="15" />
+	<E K="BwLightHue" V="341.411987304688" />
+	<E K="BwLightSaturation" V="0" />
+	<E K="BwMagenta" V="13" />
+	<E K="BwRed" V="-2.5" />
+	<E K="BwYellow" V="-12.5" />
+	<E K="Name" V="02 - -" />
+	<E K="UUID" V="16187F8D-70BF-53C3-B177-2FF71661E886" />
+</SL>
+<LDS>
+	<LD>
+		<LA>
+			<E K="Enabled" V="1" />
+			<E K="GradationCurve" V="0,0;0.0745100006461143,0.0823530033230782;0.215685993432999,0.223528996109962;1,1" />
+			<E K="GradationCurveY" V="0,0;0.200000002980232,0.217500001192093;0.400000005960464,0.384750008583069;0.600000023841858,0.561500012874603;0.800000011920929,0.761500000953674;1,1" />
+			<E K="Highlight" V="1;1;1;1" />
+			<E K="Midtone" V="0;0;0;0.010950000025332" />
+			<E K="Name" V="Kodak BW400CN (- -)" />
+			<E K="Opacity" V="70" />
+			<E K="TargetHighlight" V="1;1;1;0.950290024280548" />
+		</LA>
+		<MDS>
+			<MD>
+				<E K="BlendMode" V="0" />
+				<E K="Density" V="1" />
+				<E K="MaskType" V="1" />
+			</MD>
+		</MDS>
+	</LD>
+</LDS>

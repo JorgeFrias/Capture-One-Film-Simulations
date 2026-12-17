@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="BwBlue" V="45" />
+	<E K="BwCyan" V="-12" />
+	<E K="BwDarkHue" V="341.411987304688" />
+	<E K="BwDarkSaturation" V="0" />
+	<E K="BwEnabled" V="1" />
+	<E K="BwGreen" V="-25" />
+	<E K="BwLightHue" V="341.411987304688" />
+	<E K="BwLightSaturation" V="0" />
+	<E K="BwMagenta" V="50" />
+	<E K="BwRed" V="14" />
+	<E K="BwYellow" V="-26" />
+	<E K="ClarityMethod" V="3" />
+	<E K="Name" V="11 Cold ++" />
+	<E K="UUID" V="FF59068F-E2AD-5FDD-8E3F-4EEF4343809A" />
+</SL>
+<LDS>
+	<LD>
+		<LA>
+			<E K="Clarity" V="-15" />
+			<E K="ClarityStructure" V="-5" />
+			<E K="Enabled" V="1" />
+			<E K="GradationCurve" V="0,0.396077990531921;0.407842993736267,0.494118005037308;0.607842981815338,0.623529016971588;0.796078026294708,0.745097994804382;1,0.823529005050659" />
+			<E K="GradationCurveBlue" V="0,0.007843;0.407843,0.411765;0.607843,0.596078;0.796078,0.768628;1,0.94902" />
+			<E K="GradationCurveGreen" V="0,0.003922;0.407843,0.411765;0.607843,0.615686;0.796078,0.807843;1,1" />
+			<E K="GradationCurveRed" V="0,0;0.407843,0.4;0.607843,0.603921;0.796078,0.8;1,0.992157" />
+			<E K="GradationCurveY" V="0,0;0.200000002980232,0.200000002980232;0.400000005960464,0.395000010728836;0.600000023841858,0.592999994754791;0.800000011920929,0.792999982833862;1,1" />
+			<E K="Name" V="PX-100UV+ (Cold ++)" />
+			<E K="Opacity" V="70" />
+		</LA>
+		<MDS>
+			<MD>
+				<E K="BlendMode" V="0" />
+				<E K="Density" V="1" />
+				<E K="MaskType" V="1" />
+			</MD>
+		</MDS>
+	</LD>
+</LDS>

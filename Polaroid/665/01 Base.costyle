@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="BwBlue" V="45.0000038146973" />
+	<E K="BwCyan" V="-21" />
+	<E K="BwDarkHue" V="341.411987304688" />
+	<E K="BwDarkSaturation" V="0" />
+	<E K="BwEnabled" V="1" />
+	<E K="BwGreen" V="-21" />
+	<E K="BwLightHue" V="341.411987304688" />
+	<E K="BwLightSaturation" V="0" />
+	<E K="BwMagenta" V="35" />
+	<E K="BwRed" V="-6" />
+	<E K="BwYellow" V="-31" />
+	<E K="Name" V="01 Base" />
+	<E K="UUID" V="825240C9-401F-5EA0-A4AE-26AE6B4FC07F" />
+</SL>
+<LDS>
+	<LD>
+		<LA>
+			<E K="Enabled" V="1" />
+			<E K="GradationCurve" V="0,0.0509800016880035;0.141176000237465,0.168626993894577;0.482353001832962,0.49803900718689;1,1" />
+			<E K="GradationCurveY" V="0,0;0.200000002980232,0.200000002980232;0.400000005960464,0.395000010728836;0.600000023841858,0.592999994754791;0.800000011920929,0.792999982833862;1,1" />
+			<E K="Highlight" V="1;1;1;1" />
+			<E K="Midtone" V="0;0;0;0.00365000008605421" />
+			<E K="Name" V="Polaroid 665" />
+			<E K="Opacity" V="70" />
+			<E K="Shadow" V="0;0;0;0.0189089998602867" />
+			<E K="TargetHighlight" V="1;1;1;0.983430027961731" />
+		</LA>
+		<MDS>
+			<MD>
+				<E K="BlendMode" V="0" />
+				<E K="Density" V="1" />
+				<E K="MaskType" V="1" />
+			</MD>
+		</MDS>
+	</LD>
+</LDS>

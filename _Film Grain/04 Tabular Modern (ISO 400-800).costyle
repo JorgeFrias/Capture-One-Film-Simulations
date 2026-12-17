@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="FilmGrainAmount" V="30" />
+	<E K="FilmGrainDensity" V="0" />
+	<E K="FilmGrainGranularity" V="30" />
+	<E K="FilmGrainType" V="4" />
+	<E K="Name" V="04 Tabular Modern (ISO 400-800)" />
+	<E K="UUID" V="9E508326-1D0D-55A4-B289-E12DA1905F5B" />
+</SL>

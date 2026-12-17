@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<SL Engine="1300">
+	<E K="FilmGrainAmount" V="22" />
+	<E K="FilmGrainDensity" V="0" />
+	<E K="FilmGrainGranularity" V="25" />
+	<E K="FilmGrainType" V="2" />
+	<E K="Name" V="02 Soft Portrait (ISO 160-200)" />
+	<E K="UUID" V="249125B0-F097-51D4-B81C-13F6BB3ADAE0" />
+</SL>
