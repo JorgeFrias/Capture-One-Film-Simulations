@@ -18,6 +18,7 @@ jobs:
       - name: Build the .costylepack
         run: |
           dir="Capture One Film Simulations Layered"
+          mkdir -p "build/$dir"
           rsync -a --exclude='/build/' --include='*/' --include='*.costyle' --exclude='*' --prune-empty-dirs ./ "build/$dir/"
           (cd build && zip -qr ../Capture-One-Film-Simulations-Layered.costylepack "$dir")
 
