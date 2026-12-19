@@ -53,7 +53,9 @@ This repository fixes those issues while keeping each style's original color spl
 
 ## Installation & One-Time Setup
 
-Clone (or download and unzip) this repository directly into your Capture One Custom Styles directory:
+**Easiest:** download [`Capture-One-Film-Simulations-Layered.costylepack`](https://github.com/JorgeFrias/Capture-One-Film-Simulations/releases/latest/download/Capture-One-Film-Simulations-Layered.costylepack) from the latest release and double-click it. Capture One imports every style into a **Capture One Film Simulations Layered** group.
+
+**Or clone with git** (lets you update later with `git pull`) directly into your Capture One Custom Styles directory:
 
 - **macOS:**
   ```bash
