@@ -184,6 +184,19 @@ These do **not** move Capture One's Exposure slider—they adjust curve contrast
 
 ---
 
+## Releasing
+
+Every release note is **one plain paragraph** of two to four sentences, written for photographers: what changed in the styles and why it matters, not which files or pull requests moved. No headings, lists, links or Markdown. The [website](https://jorgefrias.github.io/Capture-One-Film-Simulations-Web/) shows it as-is in its releases table.
+
+The note is the message of an annotated tag. Pushing the tag builds the `.costylepack` and publishes the release; the workflow refuses lightweight tags and messages with more than one paragraph.
+
+```bash
+git tag -a v1.1.0 -m "Black and white styles now open at 100% opacity, so a single click gives the full look without raising the layer by hand."
+git push origin v1.1.0
+```
+
+---
+
 ## Credits & License
 
 - **Original Film Styles:** Based on [`lolochristen/CaptureOne_FilmStyles`](https://github.com/lolochristen/CaptureOne_FilmStyles) (MIT License).

@@ -1,4 +1,5 @@
-# Push a tag like v1.0.0 to publish a release with a double-click installer.
+# Push an annotated tag like v1.0.0 to publish a release with a double-click installer.
+# The tag message is the release note: one plain paragraph (see README, Releasing).
 # A .costylepack is a zip; Capture One names the style group after its top folder.
 name: Release style pack
 
@@ -15,6 +16,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # checkout turns the tag into a lightweight one, so fetch the tag object to read its message.
+      - name: Read the release note from the tag
+        run: |
+          git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
+          if [ "$(git cat-file -t "$GITHUB_REF_NAME")" != tag ]; then
+            echo "::error::$GITHUB_REF_NAME is a lightweight tag. Tag with: git tag -a $GITHUB_REF_NAME -m \"One paragraph of notes.\""; exit 1
+          fi
+          # git folds the first paragraph into the subject; anything after a blank line is the body.
+          subject=$(git tag -l --format='%(contents:subject)' "$GITHUB_REF_NAME")
+          body=$(git tag -l --format='%(contents:body)' "$GITHUB_REF_NAME")
+          if [ -z "$subject" ] || [ -n "$body" ]; then
+            echo "::error::The tag message must be one plain paragraph: no blank lines, headings or lists."; exit 1
+          fi
+          case "$subject" in '#'*|'* '*|'- '*) echo "::error::The tag message must be plain prose, not Markdown."; exit 1;; esac
+          printf '%s\n' "$subject" > notes.txt
+
       - name: Build the .costylepack
         run: |
           dir="Capture One Film Simulations Layered"
@@ -25,4 +42,4 @@ jobs:
       - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" Capture-One-Film-Simulations-Layered.costylepack --title "$GITHUB_REF_NAME" --generate-notes
+        run: gh release create "$GITHUB_REF_NAME" Capture-One-Film-Simulations-Layered.costylepack --title "$GITHUB_REF_NAME" --notes-file notes.txt
