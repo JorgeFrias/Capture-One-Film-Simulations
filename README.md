@@ -98,11 +98,11 @@ On the **Background (`Image Layer`)**, set your **Exposure**, **White Balance**,
 ### 3. Audition by Hovering, Then Click One Film Style
 Expand any film stock folder (e.g. `Kodak ▸ Portra 400 UC` or `Fuji ▸ Fortia SP`):
 - **Hover** down `01 Base`, `02 - -`, `03 -`, `04 +`, `05 ++` to preview each look live without creating layers.
-- **Click** once to apply. It creates a self-named Adjustment Layer (e.g. `Fuji Fortia SP (- -)`) at **`70%` Opacity**.
+- **Click** once to apply. It creates a self-named Adjustment Layer (e.g. `Fuji Fortia SP (- -)`) at **`70%` Opacity** (`100%` for black and white stocks, so no colour shows through).
 - *(Tip: While `Stack Styles` is ON, delete the previous film layer in **Layers & Masks** before clicking a new one if you want to swap stocks.)*
 
 ### 4. Tune Opacity & Optional Utilities (`_Utilities`)
-- Adjust the film layer's **Opacity** (`70%` default; pull down to `30–50%` for a subtle tint, or push up to `100%` for full character).
+- Adjust the film layer's **Opacity** (`70%` default, `100%` for black and white; pull down to `30–50%` for a subtle tint, or push up to `100%` for full character).
 - **Portraits in open shade:** If blue skylight or a vivid stock pushes skin slightly purplish-pink, stack `_Utilities ▸ 01 Skin Tone (Warm & Even)`. It adds a dedicated Adjustment Layer (`Hue +3.45`, `Uniformity Hue 50.5`) that warms and evens skin tones without touching White Balance, skies, or foliage—so you can `Copy/Apply` it across an entire roll.
 
 ### 5. Finish with Optional Grain (`_Film Grain`)
@@ -147,7 +147,7 @@ Because the 586 film styles carry no `FilmGrain*` tags, you can choose a grain p
 | :--- | :--- | :--- |
 | **Folder Structure** | 6 flat brand folders (up to 243 styles in one list; breaks scrolling) | **73** per-stock folders (`Kodak ▸ Gold 200`, `Fuji ▸ Velvia 50`, …; max 18 items per folder) |
 | **Sorting & Labels** | Redundant brand prefixes; `Base` buried at the bottom, `Cool +` above `Cool` | Clean numbered short labels (`01 Base`, `02 - -`, `03 -`, `04 +`, …) synced across filenames and XML `Name` tags |
-| **Layer Architecture** | Applied directly to Background (no Opacity slider, overwrites base edits) | Self-named 100%-filled **`<LDS>` Adjustment Layers** (e.g. `Kodak Portra 400 UC (-)`) starting at **`70%` Opacity** |
+| **Layer Architecture** | Applied directly to Background (no Opacity slider, overwrites base edits) | Self-named 100%-filled **`<LDS>` Adjustment Layers** (e.g. `Kodak Portra 400 UC (-)`) starting at **`70%` Opacity** (`100%` for black and white) |
 | **2013 RGB S-Curves** | Harsh quarter-tone shadow crush (`25% → 13%`) on 130+ styles | Decomposed `R/G/B` curves: **100%** of each film's color split and matte endpoints preserved; interior S-curve contrast tamed to **25%** |
 | **Skin-Tone Bug** | Hardcoded `-16` saturation Skin Tone patch in all 586 files | Removed from all 586 files |
 | **Sharpening & HDR** | Overwrote `UsmAmount` (`0–40`), `UsmRadius`, `HighlightRecovery`, `ShadowRecovery` | Removed; native camera RAW sharpening and your HDR edits stay untouched |
